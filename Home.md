@@ -1,3 +1,3 @@
 Welcome to the BrackeysRPG wiki!
 
-[Project Model](files/Model.eap "Project Model")
+[Project Model](Model.eap "Project Model")
